@@ -1,0 +1,10 @@
+/Users/prabhugopal/Workspace/github/markd-rs/src-tauri/target/aarch64-apple-darwin/release/deps/filetime-e8c609055c830308.d: /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/lib.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/mod.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/utimes.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/macos.rs
+
+/Users/prabhugopal/Workspace/github/markd-rs/src-tauri/target/aarch64-apple-darwin/release/deps/libfiletime-e8c609055c830308.rlib: /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/lib.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/mod.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/utimes.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/macos.rs
+
+/Users/prabhugopal/Workspace/github/markd-rs/src-tauri/target/aarch64-apple-darwin/release/deps/libfiletime-e8c609055c830308.rmeta: /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/lib.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/mod.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/utimes.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/macos.rs
+
+/Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/lib.rs:
+/Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/mod.rs:
+/Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/utimes.rs:
+/Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/filetime-0.2.27/src/unix/macos.rs:
