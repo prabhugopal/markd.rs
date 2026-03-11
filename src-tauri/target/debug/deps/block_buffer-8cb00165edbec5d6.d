@@ -1,8 +1,0 @@
-/Users/prabhugopal/Workspace/github/markd-rs/src-tauri/target/debug/deps/block_buffer-8cb00165edbec5d6.d: /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/lib.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/sealed.rs
-
-/Users/prabhugopal/Workspace/github/markd-rs/src-tauri/target/debug/deps/libblock_buffer-8cb00165edbec5d6.rlib: /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/lib.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/sealed.rs
-
-/Users/prabhugopal/Workspace/github/markd-rs/src-tauri/target/debug/deps/libblock_buffer-8cb00165edbec5d6.rmeta: /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/lib.rs /Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/sealed.rs
-
-/Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/lib.rs:
-/Users/prabhugopal/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/block-buffer-0.10.4/src/sealed.rs:
